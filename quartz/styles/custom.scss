@@ -1,0 +1,15 @@
+@use "./variables.scss" as *;
+
+// put your custom CSS here!
+
+/* Eigene (deutsche) Callout-Typen einfärben */
+.callout[data-callout="definition"] { --color: #2563eb; --border: #2563eb44; --bg: #2563eb12; --callout-icon: var(--callout-icon-abstract); }
+.callout[data-callout="satz"]       { --color: #7c3aed; --border: #7c3aed44; --bg: #7c3aed12; --callout-icon: var(--callout-icon-note); }
+.callout[data-callout="formel"]     { --color: #0891b2; --border: #0891b244; --bg: #0891b212; --callout-icon: var(--callout-icon-info); }
+.callout[data-callout="herleitung"] { --color: #6b7280; --border: #6b728044; --bg: #6b728012; --callout-icon: var(--callout-icon-note); }
+.callout[data-callout="beispiel"]   { --color: #16a34a; --border: #16a34a44; --bg: #16a34a12; --callout-icon: var(--callout-icon-example); }
+.callout[data-callout="frage"]      { --color: #d97706; --border: #d9770644; --bg: #d9770612; --callout-icon: var(--callout-icon-question); }
+.callout[data-callout="merke"]      { --color: #dc2626; --border: #dc262644; --bg: #dc262612; --callout-icon: var(--callout-icon-warning); }
+
+/* Abbildungen zentriert und nicht zu groß */
+article img { display: block; margin: 0.6rem auto; max-width: min(560px, 100%); height: auto; }
